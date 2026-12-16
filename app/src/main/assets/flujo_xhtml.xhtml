@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.0//EN" "http://www.wapforum.org/DTD/xhtml-mobile10.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es">
+  <head>
+    <title>SERUIDO - Flujo de medicion</title>
+  </head>
+  <body>
+    <h1>SERUIDO</h1>
+    <div id="paso1">
+      <h2>Paso 1 - Medir ruido</h2>
+      <p>Monitoreo de ruido ambiental.<br />Abre Medir con microfono y pulsa Comenzar para estimar el nivel de ruido en dB.</p>
+      <p><a href="#paso2">Siguiente</a></p>
+    </div>
+    <div id="paso2">
+      <h2>Paso 2 - Guardar medicion</h2>
+      <p>Escribe el nombre de la zona y guarda la medicion.<br />La cifra es una estimacion aproximada.</p>
+      <form action="#paso3" method="get">
+        <p>
+          Zona: <input type="text" name="zona" value="" />
+          <input type="submit" value="Guardar" />
+        </p>
+      </form>
+    </div>
+    <div id="paso3">
+      <h2>Paso 3 - Ver historial</h2>
+      <p>El registro quedo guardado en el celular.<br />Consultalo en Historial para ver el detalle o eliminarlo.</p>
+      <p><a href="#paso1">Reiniciar</a></p>
+    </div>
+  </body>
+</html>

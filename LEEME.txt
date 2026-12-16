@@ -1,0 +1,29 @@
+SERUIDO - proyecto completo de Android Studio (Kotlin + Jetpack Compose + Room)
+
+CÓMO ABRIRLO
+1. Descomprime el ZIP.
+2. En Android Studio: File > Open > selecciona la carpeta descomprimida (la que tiene settings.gradle.kts).
+3. Espera el "Sync" de Gradle (necesita internet la primera vez; descarga Gradle 9.1.0 y las librerías).
+4. Crea/elige un emulador (API 26 o superior) y presiona Run.
+
+ACCESO DE DEMOSTRACIÓN: usuario "demo" · contraseña "seruido123"
+(Es un acceso local de demostración, no autenticación real de producción.)
+
+Si Android Studio ofrece actualizar el AGP o Gradle, puedes aceptar; la app no depende de versiones concretas.
+
+EJECUTAR EN UN CELULAR REAL (Android 8.0 o superior)
+1. En el celular: Ajustes > Acerca del teléfono > toca 7 veces "Número de compilación".
+2. Ajustes > Opciones de desarrollador > activa "Depuración por USB".
+3. Conecta el celular por USB, acepta "¿Permitir depuración USB?" y elige el modo "Transferir archivos".
+4. En Android Studio, el celular aparece en la lista de dispositivos (arriba). Selecciónalo y pulsa Run.
+5. Concede los permisos de micrófono y ubicación cuando la app los pida. Activa el GPS y los datos/WiFi para ver el mapa.
+
+SIN CABLE: Build > Build Bundle(s) / APK(s) > Build APK(s). El archivo queda en
+app/build/outputs/apk/debug/app-debug.apk. Pásalo al celular e instálalo (permite "instalar apps de orígenes desconocidos").
+
+NUEVAS FUNCIONES
+- Estadísticas: promedio, máximo, mínimo, tendencia por día y distribución por nivel.
+- Ajustes y alertas: umbral de alerta, notificación local y calibración del micrófono (±dB).
+- Resumen de sesión al medir (promedio, máx, mín) y guardado como un solo registro.
+- Historial: búsqueda por zona, filtros por tipo, nivel y fecha, y exportación a CSV (se comparte por WhatsApp, correo, etc.).
+- Mapa: filtro por nivel de ruido.
